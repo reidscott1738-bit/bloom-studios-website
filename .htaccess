@@ -38,7 +38,23 @@
   <FilesMatch "\.html$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
   </FilesMatch>
+  # robots.txt, sitemap.xml and llms.txt: re-check hourly so edits reach crawlers fast
+  <FilesMatch "^(robots\.txt|sitemap\.xml|llms\.txt)$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
   Header set X-Content-Type-Options "nosniff"
+</IfModule>
+
+# ---------- One canonical host: https://bloomwebworks.com ----------
+# (SEO, Dec 2026) flowerbloomstudios.com and every www host 301 to the apex,
+# so Google sees exactly one site and all links/ranking signals consolidate.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  RewriteCond %{HTTP_HOST} ^(www\.)?flowerbloomstudios\.com$ [NC,OR]
+  RewriteCond %{HTTP_HOST} ^www\.bloomwebworks\.com$ [NC]
+  RewriteRule ^(.*)$ https://bloomwebworks.com/$1 [R=301,L]
 </IfModule>
 
 # ---------- Force HTTPS (canonical protocol) ----------

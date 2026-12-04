@@ -1,5 +1,5 @@
 # robots.txt — Bloom Web Works
-# https://flowerbloomstudios.com
+# https://bloomwebworks.com
 
 User-agent: *
 Allow: /
@@ -21,4 +21,19 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://flowerbloomstudios.com/sitemap.xml
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://bloomwebworks.com/sitemap.xml
