@@ -283,6 +283,48 @@
   .related a:hover{color:var(--green-light)}
   @media (max-width:900px){ .niche-grid{grid-template-columns:repeat(2,1fr)} }
   @media (max-width:560px){ .niche-grid{grid-template-columns:1fr} }
+
+  /* ============ Google Maps plan (offer) ============ */
+  .offer-wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,4vw,44px);align-items:start}
+  .check-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+  .check-list li{display:flex;gap:12px;font-size:clamp(16px,4vw,18px);line-height:1.5;color:rgba(244,241,234,0.85)}
+  .check-list li::before{content:"\2713";color:var(--green);font-weight:700;flex-shrink:0}
+  .check-list li strong{color:var(--cream)}
+  .check-list .sub{display:block;font-size:15px;color:rgba(244,241,234,0.6);margin-top:4px}
+  .on-light .check-list li{color:var(--ink-muted)} .on-light .check-list li strong{color:var(--ink)} .on-light .check-list .sub{color:var(--ink-muted)}
+  .price-card{background:var(--cream);color:var(--ink);border-radius:20px;padding:clamp(26px,4vw,36px);border:2px solid var(--green);box-shadow:0 20px 50px rgba(0,0,0,0.25)}
+  .price-card .tag{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;border-radius:999px;padding:6px 12px;margin-bottom:14px}
+  .price-card .amt{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(46px,9vw,64px);line-height:1;color:var(--ink)}
+  .price-card .amt span{font-size:20px;font-weight:700;color:var(--ink-muted)}
+  .price-card .per{font-size:15px;color:var(--ink-muted);margin:8px 0 18px}
+  .price-card .guar{background:rgba(47,191,113,0.12);border:1px solid rgba(22,107,60,0.3);border-radius:12px;padding:14px 16px;font-weight:600;font-size:15px;line-height:1.5;color:var(--green-ink);margin:16px 0 20px}
+  .price-card .btn{display:block;width:100%}
+  .price-card .mini{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;font-size:15px;color:var(--ink-muted)}
+  .price-card .mini li::before{content:"\2713  ";color:var(--green-ink);font-weight:700}
+  .price-card .alt{font-size:14px;color:var(--ink-muted);margin-top:14px;text-align:center}
+  .result-card{background:var(--panel);border:1px solid rgba(244,241,234,0.12);border-radius:16px;padding:clamp(24px,4vw,30px)}
+  .result-card .num{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(34px,7vw,46px);line-height:1.05;color:var(--gold);margin-bottom:10px}
+  .result-card .what{font-weight:600;color:var(--cream);font-size:17px;margin-bottom:8px}
+  .result-card p{font-size:15.5px;line-height:1.6;color:rgba(244,241,234,0.7)}
+  .fineprint{font-size:13.5px;line-height:1.55;color:rgba(244,241,234,0.55);text-align:center;max-width:760px;margin:26px auto 0}
+  .on-light .fineprint{color:var(--ink-muted)}
+  .step-num{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--green);color:var(--bg-dark);font-family:Syne,sans-serif;font-weight:800;margin-bottom:16px}
+  .math-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+  .math-card{background:#fff;border:1px solid rgba(13,31,19,0.12);border-radius:16px;padding:22px}
+  .math-card .lbl{font-weight:600;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:8px}
+  .math-card .val{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(24px,5vw,30px);color:var(--ink);line-height:1.15}
+  .math-card p{font-size:15px;line-height:1.55;color:var(--ink-muted);margin-top:8px}
+  .math-card.win{border:2px solid var(--green);background:rgba(47,191,113,0.08)}
+  .math-card.win .val{color:var(--green-ink)}
+  .vs-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:20px}
+  .vs-card{border-radius:18px;padding:clamp(24px,4vw,32px);border:1px solid rgba(244,241,234,0.14);background:var(--panel)}
+  .vs-card.main{border:2px solid var(--green)}
+  .vs-card h3{font-family:Syne,sans-serif;font-weight:700;font-size:clamp(21px,4.6vw,25px);color:var(--cream);margin:6px 0 10px}
+  .vs-card .price{font-weight:700;color:var(--gold);margin-bottom:14px}
+  .vs-card p{color:rgba(244,241,234,0.7);font-size:16px;line-height:1.6;margin-bottom:16px}
+  .plan-strip{background:var(--green);color:var(--bg-dark);text-align:center;font-weight:600;font-size:15px;padding:10px 16px;line-height:1.4}
+  .plan-strip a{color:var(--bg-dark);text-decoration:underline;font-weight:700}
+  @media (max-width:860px){.offer-wrap,.vs-grid{grid-template-columns:1fr}.math-grid{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {
@@ -454,7 +496,8 @@
     <div class="nav-links" id="navLinks">
       <a href="../">Home</a>
       <a href="../portfolio.html">Work</a>
-      <a href="../#services">Services</a>
+      <a href="../google-business-profile-optimization/">Google Maps Plan</a>
+      <a href="../custom-website-design/">Websites</a>
       <a href="../about.html">About</a>
       <a href="../contact.html">Contact</a>
       <a href="../book.html" class="btn btn-quote">Book a Free Call</a>
@@ -475,12 +518,47 @@
       <p class="lead" style="max-width:640px">Custom websites for home service companies throughout Ascension Parish, built around your business and live in as little as 2 weeks.</p>
       <div class="cta-row">
         <a href="../book.html" class="btn btn-primary">Book My Free Call</a>
-        <a href="../portfolio.html" class="btn btn-outline">See My Work &rarr;</a>
+        <a href="#plan" class="btn btn-outline">See the $275 Plan &rarr;</a>
       </div>
       <div class="assurance"><span style="color:var(--green)">&#10003;</span> Flat price quoted up front&nbsp;&nbsp;&middot;&nbsp;&nbsp;<span style="color:var(--green)">&#10003;</span> Live in as little as 2 weeks&nbsp;&nbsp;&middot;&nbsp;&nbsp;<span style="color:var(--green)">&#10003;</span> 24/7 support, direct from me</div>
     </div>
   </div>
 </section>
+
+<!-- ============ GOOGLE MAPS PLAN (offer) ============ -->
+<section id="plan" class="section" style="border-top:1px solid rgba(244,241,234,0.09)">
+  <div class="container">
+    <div class="head-center" style="max-width:820px">
+      <div class="eyebrow" style="color:var(--green-light)">The Google Maps Plan</div>
+      <h2 class="h2">Everything you need to get found on Google, for one flat monthly price.</h2>
+    </div>
+    <div class="offer-wrap">
+      <ul class="check-list">
+        <li><span><strong>Google Business Profile optimization.</strong> Your categories, services, service area and description set up around what your customers actually search.<span class="sub">This is the listing that shows up on Google Maps and in the map results at the top of Google.</span></span></li>
+        <li><span><strong>Ongoing automated profile management.</strong> The system we install handles the weekly Google work: posts, review replies, asking for reviews, profile fixes, and Maps ranking reports.<span class="sub">So your profile stays active without you remembering to touch it.</span></span></li>
+        <li><span><strong>A professional website.</strong> Fast, mobile friendly, and built to turn a Google search into a phone call.</span></li>
+        <li><span><strong>A domain.</strong> Your own web address, included.</span></li>
+        <li><span><strong>No contract.</strong> Month to month. Stay because it works, not because you signed something.</span></li>
+        <li><span><strong>90-day money-back guarantee.</strong> If you don't see results in 90 days, you get your money back.</span></li>
+      </ul>
+      <div class="price-card">
+        <div class="tag">The Google Maps Plan</div>
+        <div class="amt">$275<span>/month</span></div>
+        <div class="per">About $9 a day. Website and domain included.</div>
+        <ul class="mini">
+          <li>Google Business Profile optimization</li>
+          <li>Ongoing automated management</li>
+          <li>Professional website + domain</li>
+          <li>Month to month, no contract</li>
+        </ul>
+        <div class="guar">If you don't see results in 90 days, you get your money back.</div>
+        <a href="../book.html" class="btn btn-primary">Claim My Free Call &rarr;</a>
+        <div class="alt">Free 15-minute call. No pressure. <a href="../google-business-profile-optimization/">See full plan details</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <!-- ============ LOCAL CONTEXT ============ -->
 <section class="section section-sand on-light">
@@ -653,10 +731,10 @@
 <section class="section">
   <div class="container">
     <div class="cta-band">
-      <h2 class="h2">Let's talk about your website.</h2>
-      <p>Fifteen minutes on the phone and you will know what your site needs, what it would cost, and how fast it could be live. No pressure either way.</p>
+      <h2 class="h2">Get found on Google, with a website included.</h2>
+      <p>$275 a month for Google Business Profile optimization and ongoing management, plus a professional website and domain. No contract. If you don't see results in 90 days, you get your money back.</p>
       <a href="../book.html" class="btn btn-primary">Book My Free Call &rarr;</a>
-      <div style="margin-top:14px;font-weight:500;font-size:14px;color:rgba(244,241,234,0.6)">Free, no pressure. Just a straight answer about what your site needs and what it costs.</div>
+      <div style="margin-top:14px;font-weight:500;font-size:14px;color:rgba(244,241,234,0.6)">Free, no pressure. Want a custom site instead? <a href="../custom-website-design/">See custom websites</a>.</div>
     </div>
   </div>
 </section>
@@ -671,7 +749,7 @@
           <img src="../images/bloom-web-works-logo.webp" alt="" width="800" height="676" loading="lazy" decoding="async">
           <span>Bloom Web Works</span>
         </a>
-        <p>Custom websites for home service businesses. Flat price up front, live in as little as 2 weeks, and 24/7 support after launch.</p>
+        <p>Google Business Profile management plus a professional website and domain for home service businesses. $275 a month, no contract, 90-day money-back guarantee. Custom website builds also available.</p>
         <div class="fmeta"><a href="tel:+12253635220">225-363-5220</a><br>Baton Rouge, LA<br>Mon to Fri, 8am to 7pm</div>
       </div>
       <div class="fcol">
@@ -702,7 +780,7 @@
         <a href="../book.html">Book a Free Call</a>
       </div>
     </div>
-    <div class="footer-copy">&copy; 2026 Bloom Web Works by Reid Scott. Custom web design in Baton Rouge, Louisiana.</div>
+    <div class="footer-copy">&copy; 2026 Bloom Web Works by Reid Scott. Google Maps marketing and web design for home service businesses, based in Baton Rouge, Louisiana.</div>
   </div>
 </footer>
 
