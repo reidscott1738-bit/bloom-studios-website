@@ -93,6 +93,56 @@
   .hero .cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
   .hero .assurance{font-weight:500;font-size:13px;color:rgba(244,241,234,0.6)}
   .hero-img{width:100%;max-width:556px;height:auto;aspect-ratio:556/630;object-fit:cover;border-radius:16px;box-shadow:0 30px 70px rgba(0,0,0,0.45);display:block;margin:0 auto}
+  /* ---- hero mockup: stylized local search results on a phone ---- */
+  .mock{position:relative;width:100%;max-width:500px;aspect-ratio:500/600;margin:0 auto;container-type:inline-size}
+  .mock-site{position:absolute;right:0;top:9%;width:56%;height:58%;background:var(--cream);border-radius:3.2cqw;box-shadow:0 30px 70px rgba(0,0,0,0.45);overflow:hidden;transform:rotate(3deg)}
+  .mock-site .bar{display:flex;align-items:center;gap:1cqw;padding:2cqw 2.4cqw;background:var(--sand);border-bottom:1px solid rgba(13,31,19,0.08)}
+  .mock-site .bar i{width:1.4cqw;height:1.4cqw;border-radius:50%;background:rgba(13,31,19,0.2)}
+  .mock-site .url{margin-left:32%;flex:1;font-size:2.1cqw;color:var(--ink-muted);background:#fff;border-radius:99px;padding:0.7cqw 2cqw;white-space:nowrap;overflow:hidden}
+  .mock-site .pg{padding:16% 8% 0 40%}
+  .mock-site .eb{width:46%;height:1.4cqw;border-radius:2px;background:var(--green);opacity:0.7;margin-bottom:2.4cqw}
+  .mock-site .t{height:3.4cqw;border-radius:3px;background:var(--ink);margin-bottom:1.6cqw}
+  .mock-site .t.s{width:72%}
+  .mock-site .p{height:1.4cqw;border-radius:2px;background:rgba(13,31,19,0.16);margin:2.6cqw 0 1.4cqw}
+  .mock-site .p.s{width:80%;margin-top:0}
+  .mock-site .cta{display:inline-block;margin-top:3cqw;font-size:2.2cqw;font-weight:700;color:var(--bg-dark);background:var(--green);border-radius:1.4cqw;padding:1.6cqw 3cqw}
+  .mock-site .tag{position:absolute;left:40%;bottom:7%;font-size:2cqw;font-weight:600;color:var(--green-ink);letter-spacing:0.04em;text-transform:uppercase}
+  .phone{position:absolute;left:3%;top:0;width:60%;height:100%;background:var(--bg-darker);border:2cqw solid #040b06;border-radius:7cqw;box-shadow:0 30px 70px rgba(0,0,0,0.55),0 0 0 1px rgba(244,241,234,0.14);overflow:hidden;display:flex;flex-direction:column}
+  .phone .notch{position:absolute;left:50%;top:1.6cqw;transform:translateX(-50%);width:22%;height:3.4cqw;border-radius:99px;background:#040b06;z-index:3}
+  .ph-search{position:relative;z-index:2;margin:9cqw 3.2cqw 0;display:flex;align-items:center;gap:1.8cqw;padding:2.2cqw 3cqw;border-radius:99px;background:var(--panel);border:1px solid rgba(244,241,234,0.12);font-size:2.6cqw;color:var(--cream);box-shadow:0 6px 18px rgba(0,0,0,0.35)}
+  .ph-search svg{width:3cqw;height:3cqw;flex:none;color:var(--green-light)}
+  .ph-map{position:relative;margin-top:-5cqw;height:34%;flex:none;background:
+      linear-gradient(118deg,transparent 46%,rgba(244,241,234,0.10) 46.4%,rgba(244,241,234,0.10) 48.4%,transparent 48.8%),
+      linear-gradient(28deg,transparent 60%,rgba(244,241,234,0.07) 60.3%,rgba(244,241,234,0.07) 61.6%,transparent 62%),
+      repeating-linear-gradient(0deg,transparent 0 11.5%,rgba(244,241,234,0.045) 11.5% 12.5%),
+      repeating-linear-gradient(90deg,transparent 0 13.5%,rgba(244,241,234,0.045) 13.5% 14.5%),
+      #10261A}
+  .ph-map .pin{position:absolute;width:3.2cqw;height:3.2cqw;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:rgba(244,241,234,0.28)}
+  .ph-map .pin.p1{left:22%;top:66%}.ph-map .pin.p2{left:74%;top:44%}.ph-map .pin.p3{left:62%;top:78%}
+  .ph-map .pin.me{left:42%;top:42%;width:5cqw;height:5cqw;background:var(--green);box-shadow:0 0 0 0 rgba(47,191,113,0.55);animation:mockPulse 2.4s ease-out infinite}
+  .ph-map .pin.me::after{content:"";position:absolute;inset:32%;border-radius:50%;background:var(--bg-darker)}
+  @keyframes mockPulse{0%{box-shadow:0 0 0 0 rgba(47,191,113,0.55)}70%{box-shadow:0 0 0 4cqw rgba(47,191,113,0)}100%{box-shadow:0 0 0 0 rgba(47,191,113,0)}}
+  .ph-list{flex:1;display:flex;flex-direction:column;gap:2cqw;padding:3cqw 3.2cqw;background:var(--bg-darker)}
+  .ph-card{border-radius:3cqw;padding:3cqw;background:var(--panel);border:1px solid rgba(244,241,234,0.08)}
+  .ph-card.top{border:1.5px solid var(--green);box-shadow:0 0 0 1cqw rgba(47,191,113,0.12)}
+  .ph-card .nm{font-family:Syne,sans-serif;font-weight:800;font-size:3.5cqw;line-height:1.1;color:var(--cream)}
+  .ph-card .st{margin-top:1cqw;font-size:2.7cqw;letter-spacing:0.15em;color:var(--gold)}
+  .ph-card .meta{margin-top:0.6cqw;font-size:2.3cqw;color:rgba(244,241,234,0.6)}
+  .ph-card .meta b{color:var(--green-light);font-weight:600}
+  .ph-card .btns{display:flex;gap:1.6cqw;margin-top:2.4cqw}
+  .ph-card .btns span{flex:1;text-align:center;font-size:2.3cqw;font-weight:600;padding:1.6cqw 0;border-radius:99px;border:1px solid rgba(244,241,234,0.2);color:var(--cream)}
+  .ph-card .btns span.call{background:var(--green);border-color:var(--green);color:var(--bg-dark);font-weight:700}
+  .ph-card.ghost{opacity:0.45}
+  .ph-card.ghost i{display:block;height:2.4cqw;border-radius:3px;background:rgba(244,241,234,0.22)}
+  .ph-card.ghost i+i{margin-top:1.4cqw;width:55%;height:1.8cqw;background:rgba(244,241,234,0.13)}
+  .ph-card.ghost.g2{opacity:0.25}
+  .ph-ex{position:absolute;top:21cqw;right:5cqw;z-index:2;font-size:2cqw;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:rgba(244,241,234,0.55);background:rgba(10,24,15,0.8);border-radius:99px;padding:0.6cqw 1.8cqw}
+  .mock-badge{position:absolute;right:2%;bottom:7%;z-index:4;display:flex;align-items:center;gap:2.2cqw;padding:2.6cqw 3.6cqw 2.6cqw 2.6cqw;border-radius:3.4cqw;background:var(--cream);color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,0.5)}
+  .mock-badge .ic{width:7cqw;height:7cqw;flex:none;border-radius:50%;background:var(--green);color:var(--bg-dark);display:grid;place-items:center}
+  .mock-badge .ic svg{width:3.8cqw;height:3.8cqw}
+  .mock-badge b{display:block;font-family:Syne,sans-serif;font-weight:800;font-size:3.3cqw;line-height:1.1}
+  .mock-badge small{display:block;font-size:2.3cqw;color:var(--ink-muted);margin-top:0.4cqw}
+  @media (prefers-reduced-motion:reduce){.ph-map .pin.me{animation:none}}
   .hero-proof{position:relative;margin-top:48px;padding:26px 0;border-top:1px solid rgba(244,241,234,0.12);display:flex;align-items:center;gap:28px;flex-wrap:wrap}
   .hero-proof .stars{color:var(--gold);font-size:18px;letter-spacing:3px}
   .hero-proof .divider{width:1px;height:28px;background:rgba(244,241,234,0.12)}
@@ -249,6 +299,34 @@
     .nav-links .btn-quote{margin-top:14px;padding:14px 20px;border-bottom:0;text-align:center}
     .hero-grid{grid-template-columns:1fr;gap:36px}
     .hero-img{max-width:520px}
+    .mock{max-width:440px}
+  }
+  /* hero mockup: phone-first layout on small screens (desktop untouched) */
+  @media (max-width:560px){
+    .mock{max-width:400px;aspect-ratio:500/650}
+    .phone{left:0;width:76%;border-width:2.4cqw;border-radius:8cqw}
+    .mock-site{width:42%;height:46%;top:10%;transform:rotate(4deg)}
+    .mock-site .url{display:none}
+    .mock-site .pg{padding:22% 8% 0 46%}
+    .mock-site .tag{left:46%;font-size:2.4cqw}
+    .ph-search{margin:11cqw 3.6cqw 0;font-size:3.6cqw;padding:2.8cqw 3.6cqw}
+    .ph-search svg{width:3.8cqw;height:3.8cqw}
+    .ph-map{height:30%}
+    .ph-ex{top:26cqw;font-size:2.6cqw}
+    .ph-list{gap:2.6cqw;padding:3.6cqw}
+    .ph-card{padding:3.8cqw;border-radius:3.6cqw}
+    .ph-card .nm{font-size:4.8cqw}
+    .ph-card .st{font-size:3.6cqw}
+    .ph-card .meta{font-size:3.2cqw}
+    .ph-card .btns{gap:2cqw;margin-top:3cqw}
+    .ph-card .btns span{font-size:3.2cqw;padding:2.2cqw 0}
+    .ph-card.ghost i{height:3cqw}
+    .ph-card.ghost i+i{height:2.2cqw}
+    .mock-badge{right:0;bottom:5%;gap:2.6cqw;padding:3cqw 4cqw 3cqw 3cqw;border-radius:4cqw}
+    .mock-badge .ic{width:8.4cqw;height:8.4cqw}
+    .mock-badge .ic svg{width:4.6cqw;height:4.6cqw}
+    .mock-badge b{font-size:4.2cqw}
+    .mock-badge small{font-size:3.1cqw}
   }
   @media (max-width:760px){
     .grid-3{grid-template-columns:1fr}
@@ -721,7 +799,33 @@
       <div class="assurance"><span style="color:var(--green)">✓</span> <a href="#guarantee" style="color:inherit;text-decoration:underline;text-underline-offset:3px">90-day money-back guarantee</a>&nbsp;&nbsp;·&nbsp;&nbsp;<span style="color:var(--green)">✓</span> No contract&nbsp;&nbsp;·&nbsp;&nbsp;<span style="color:var(--green)">✓</span> Website and domain included</div>
     </div>
     <div class="hero-visual">
-      <img class="hero-img" src="images/hero-laptop.webp" alt="Client website shown on a laptop" width="904" height="1024" decoding="async" fetchpriority="high">
+      <div class="mock" role="img" aria-label="Illustration: a phone showing local search results for home services, with your business listed first and a Call button, next to your new website and a 90-day money-back guarantee badge">
+        <div class="mock-site" aria-hidden="true">
+          <div class="bar"><i></i><i></i><i></i><span class="url">yourbusiness.com</span></div>
+          <div class="pg"><div class="eb"></div><div class="t"></div><div class="t s"></div><div class="p"></div><div class="p s"></div><span class="cta">Get a Quote</span></div>
+          <div class="tag">Your website</div>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="notch"></div>
+          <div class="ph-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>home services near me</div>
+          <div class="ph-map"><span class="pin p1"></span><span class="pin p2"></span><span class="pin p3"></span><span class="pin me"></span></div>
+          <span class="ph-ex">Example</span>
+          <div class="ph-list">
+            <div class="ph-card top">
+              <div class="nm">Your Business Here</div>
+              <div class="st">★★★★★</div>
+              <div class="meta"><b>Open now</b> · Serves Baton Rouge</div>
+              <div class="btns"><span class="call">Call</span><span>Website</span><span>Directions</span></div>
+            </div>
+            <div class="ph-card ghost"><i></i><i></i></div>
+            <div class="ph-card ghost g2"><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="mock-badge" aria-hidden="true">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <span><b>90-day money-back</b><small>No results, no pay</small></span>
+        </div>
+      </div>
     </div>
   </div>
   <div class="container hero-proof">
