@@ -325,6 +325,10 @@
   .plan-strip{background:var(--green);color:var(--bg-dark);text-align:center;font-weight:600;font-size:15px;padding:10px 16px;line-height:1.4}
   .plan-strip a{color:var(--bg-dark);text-decoration:underline;font-weight:700}
   @media (max-width:860px){.offer-wrap,.vs-grid{grid-template-columns:1fr}.math-grid{grid-template-columns:1fr}}
+  /* nav: fit the extra link on desktop (mobile menu untouched) */
+  @media (min-width:881px){.nav-logo{flex:none}.nav-links a,.nav-logo span{white-space:nowrap}.nav-links{gap:20px}.nav-links a{font-size:15px}.nav-logo span{font-size:17px}}
+  @media (min-width:881px) and (max-width:1180px){.nav-links{gap:14px}.nav-links a{font-size:14px}.nav-links .btn-quote{padding:10px 12px}.nav-logo span{font-size:16px}}
+  @media (min-width:881px) and (max-width:1080px){.nav-logo span{display:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -498,6 +502,7 @@
       <a href="../portfolio.html">Work</a>
       <a href="../google-business-profile-optimization/">Google Maps Plan</a>
       <a href="../custom-website-design/">Websites</a>
+      <a href="../ai-receptionist/">AI Receptionist</a>
       <a href="../about.html">About</a>
       <a href="../contact.html">Contact</a>
       <a href="../book.html" class="btn btn-quote">Book a Free Call</a>
@@ -752,6 +757,7 @@
       <div class="fcol">
         <div class="fh">Services</div>
         <a href="../google-business-profile-optimization/">The Google Maps plan</a>
+        <a href="../ai-receptionist/">AI receptionist</a>
         <a href="../affordable-websites-for-home-service-businesses/">Affordable websites, $275/mo</a>
         <a href="../how-to-rank-on-google-maps/">How to rank on Google Maps</a>
         <a href="../custom-website-design/">Custom website design</a>

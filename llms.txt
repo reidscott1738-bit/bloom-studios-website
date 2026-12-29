@@ -17,8 +17,15 @@ Run by Reid Scott. The plan is built for lower-ticket home service businesses th
 - Built from scratch around the business, live in as little as two weeks, with unlimited revisions and support after launch.
 - The client owns the domain, hosting and site.
 
+## AI receptionist
+
+- Answers a business's phone calls, answers common questions, books appointments on the owner's calendar and sends the owner the details.
+- Set up by Reid around the business's services, hours and rules. Works on its own or alongside the Google Maps plan.
+- Pricing is given on the free call.
+
 ## Key pages
 
+- [AI receptionist](https://bloomwebworks.com/ai-receptionist/): What it does, sample calls, setup and common questions.
 - [Google Business Profile optimization](https://bloomwebworks.com/google-business-profile-optimization/): What the $275/month plan includes and common questions.
 - [Google Business Profile for pressure washing](https://bloomwebworks.com/google-business-profile-for-pressure-washing/)
 - [Google Business Profile for lawn care](https://bloomwebworks.com/google-business-profile-for-lawn-care/)
